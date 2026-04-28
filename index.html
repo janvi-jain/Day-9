@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+
+  <!-- css -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="default-bg">
+
+  <div class="weather-card">
+    <h3>🌤 Weather App</h3>
+
+    <div class="input-group my-3">
+      <input type="text" id="cityInput" class="form-control" placeholder="Enter city">
+      <button class="btn btn-custom" onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="weatherResult" style="display:none;">
+      <h4 id="city"></h4>
+      <img id="icon" class="weather-icon">
+      <div class="temp" id="temp"></div>
+      <p id="desc"></p>
+
+      <div class="details">
+        <div>💧 <p id="humidity"></p>
+        </div>
+        <div>🌬 <p id="wind"></p>
+        </div>
+      </div>
+    </div>
+
+    <p id="error" class="text-warning mt-2"></p>
+  </div>
+
+  <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
